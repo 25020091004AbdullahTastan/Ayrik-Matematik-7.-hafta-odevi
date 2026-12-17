@@ -1,0 +1,1 @@
+# Ayrik-Matematik-7.-hafta-odevi
